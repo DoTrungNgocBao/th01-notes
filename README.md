@@ -151,3 +151,21 @@ Thông qua bài thực hành TH01, em đã vận dụng kiến thức về compo
 **Sinh viên thực hiện: Đỗ Trung Ngọc Bảo**
 
 **BAO NOTES – React Native & Expo – TH01**
+
+## Liên kết sản phẩm
+
+- Sinh viên: Đỗ Trung Ngọc Bảo
+- Mã sinh viên: CDCNTT18A05
+- Bài thực hành: TH01
+- Tên ứng dụng: BAO NOTES
+
+### Chạy ứng dụng trực tuyến
+
+- [Mở ứng dụng trên Expo Snack](https://snack.expo.dev/@dotrungngocbao/bao-notes-th01)
+
+### Mã nguồn GitHub
+
+- [Xem mã nguồn BAO NOTES](https://github.com/DoTrungNgocBao/th01-notes)
+
+Giảng viên có thể truy cập Expo Snack để kiểm tra
+giao diện và các chức năng của ứng dụng trực tiếp.
